@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ECG Limb Lead Reversal — LITFL ECG</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <a href="../index.html">🏠 Home</a>
+  <span class="sep">|</span>
+  <span style="background:#1a1a3a;padding:2px 7px;border-radius:3px;
+               font-size:.7rem;font-weight:700;letter-spacing:.04em;
+               text-transform:uppercase;">TECHNICAL & ARTEFACTS</span>
+  <span class="sep" style="margin-left:auto;">|</span>
+  <a href="ecg-motion-artefacts.html">← ECG Motion Artefacts</a>
+  <span class="sep">·</span>
+  <a href="upper-limb-lead-reversal-la-ra.html">Upper Limb Lead Reversal (LA-RA) →</a>
+</nav>
+
+<div class="article-header" style="border-left-color:#1a1a3a;">
+  <h1>ECG Limb Lead Reversal</h1>
+  <a class="source-link" href="https://litfl.com/ecg-limb-lead-reversal-ecg-library/" target="_blank" rel="noopener">https://litfl.com/ecg-limb-lead-reversal-ecg-library/</a>
+</div>
+
+<div class="article-body">
+<body><div><div class="entry-content is-layout-flow">
+<div class="ub-styled-box ub-bordered-box wp-block-ub-styled-box" id="ub-styled-box-33673c4d-e2c9-488b-ab95-d33bf10e0ecc">
+<p id="ub-styled-box-bordered-content-"><meta charset="utf-8"/>Accidental misplacement of the limb lead electrodes is a common cause of ECG abnormality and may simulate pathology such as ectopic atrial rhythm, chamber enlargement or myocardial ischaemia and infarction</p>
+</div>
+<p>When the limb electrodes (LA, RA, LL) are exchanged without disturbing the neutral electrode (RL/N), Einthoven’s triangle is “flipped” 180 degrees or rotated, resulting in leads that switch positions, become inverted or remain unchanged (depending on their initial position and vector).</p>
+<p>Exchanging one of the limb electrodes with the neutral electrode (RL/N) disrupts Einthoven’s triangle and distorts the zero signal received from Wilson’s central terminal, altering the appearance of both limb and precordial leads. Limb leads may be grossly affected, taking on the appearance of other leads or being reduced to a flat line.</p>
+<h5 class="wp-block-heading" id="h-definitions"><strong>Definitions</strong></h5>
+<h6 class="wp-block-heading" id="h-electrodes">Electrodes</h6>
+<ul class="wp-block-list">
+<li>LA = left arm</li>
+<li>RA = right arm</li>
+<li>LL = left leg</li>
+<li>RL/N = right leg (neutral electrode)</li>
+</ul>
+<h6 class="wp-block-heading" id="h-leads">Leads</h6>
+<ul class="wp-block-list">
+<li>Bipolar leads: I, II, III</li>
+<li>Augmented unipolar leads: aVL, aVF, aVR</li>
+<li>Wilson’s central terminus (WCT): the ‘zero’ lead, produced by averaging signals from the limb electrodes</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h4 class="wp-block-heading" id="h-einthoven-triangle">Einthoven Triangle</h4>
+<p>The relationship between the limb leads and electrodes is described by <a href="https://litfl.com/willem-einthoven/" rel="noopener" target="_blank">Einthoven triangle</a>.</p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle.png" rel="noopener" target="_blank"><img alt="ECG Leads Einthoven Triangle" class="wp-image-178670" data-attachment-id="178670" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Leads Einthoven Triangle&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Einthoven Triangle" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle.png" data-lazy-sizes="(max-width: 480px) 100vw, 480px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle.png 480w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle-229x256.png 229w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle-229x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Einthoven-Triangle.png" data-orig-size="480,537" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-einthoven-triangle/" decoding="async" loading="lazy" src="../images/4347b467_ECG-Leads-Einthoven-Triangle.png" style="max-width:100%;height:auto;"/></a></figure>
+<p>Each lead has a specific quantity and direction (vector) produced by adding or subtracting voltages from the recording electrodes. </p>
+<h5 class="wp-block-heading" id="h-bipolar-leads">Bipolar leads</h5>
+<ul class="wp-block-list">
+<li>Lead I is the voltage difference between the LA and RA electrodes (LA – RA), directed towards LA at zero degrees.</li>
+<li>Lead II is the voltage difference between the LL and RA electrodes (LL – RA), directed towards LL at +60 degrees.</li>
+<li>Lead III is the voltage difference between the LL and LA electrodes (LL – LA), directed towards LL at +120 degrees.</li>
+</ul>
+<h5 class="wp-block-heading" id="h-augmented-unipolar-leads">Augmented Unipolar leads</h5>
+<ul class="wp-block-list">
+<li>Lead aVL is directed towards the LA electrode (-30 degrees), calculated as follows: aVL = LA – (RA + LL)/2.</li>
+<li>Lead aVF is directed towards the LL electrode (+90 degrees), calculated as follows: aVF = LL – (LA + RA)/2.</li>
+<li>Lead aVR is directed towards the RA electrode (-150 degrees), calculated as follows: aVR = RA – (LA + LL)/2.</li>
+</ul>
+<h5 class="wp-block-heading" id="h-wilson-s-central-terminus">Wilson’s central terminus</h5>
+<ul class="wp-block-list">
+<li>This directionless “zero lead” lead is calculated as the average input from the three limb leads: WCT = 1/3 (RA + LA + LL).</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://commons.wikimedia.org/w/index.php?curid=39235282" rel="noopener" target="_blank"><img alt="Limb_leads_of_EKG" class="wp-image-178648" data-attachment-id="178648" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;Limb_leads_of_EKG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="Limb_leads_of_EKG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG.png" data-lazy-sizes="(max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG.png 1000w, https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG-340x227.png 340w, https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG-768x512.png 768w, https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG-600x400.png 600w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG-340x227.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Limb_leads_of_EKG.png" data-orig-size="1000,667" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/limb_leads_of_ekg/" decoding="async" loading="lazy" src="../images/03a4bfe3_Limb_leads_of_EKG.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><em>An understanding of Einthoven’s triangle and the mathematical derivations of each lead will help us in understanding the ECG patterns produced by each type of limb lead reversal. </em></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-la-ra-reversal"><strong>LA/RA reversal</strong></h5>
+<p>With reversal of the LA and RA electrodes, Einthoven’s triangle flips 180 degrees horizontally around an axis formed by lead aVF. </p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal LA-RA diagram" class="wp-image-178669" data-attachment-id="178669" data-comments-opened="1" data-image-caption="&lt;p&gt;ECG LA-RA Lead reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Lead reversal LA-RA diagram&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal LA-RA diagram" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram.png" data-lazy-sizes="(max-width: 495px) 100vw, 495px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram.png 495w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram-234x256.png 234w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram-234x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-RA-diagram.png" data-orig-size="495,542" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-la-ra-diagram/" decoding="async" loading="lazy" src="../images/5bd9f31c_ECG-Lead-reversal-LA-RA-diagram.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>This has the following effects on the ECG:</strong></p>
+<ul class="wp-block-list">
+<li>Lead I becomes inverted</li>
+<li>Leads II and III switch places</li>
+<li>Leads aVL and aVR switch places</li>
+<li>Lead aVF remains unchanged</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal.jpg" rel="noopener" target="_blank"><img alt="ECG Leads LA RA Reversal" class="wp-image-178650" data-attachment-id="178650" data-comments-opened="1" data-image-caption="&lt;p&gt;LA/RA reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads LA RA Reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads LA RA Reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal.jpg" data-lazy-sizes="auto, (max-width: 770px) 100vw, 770px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal.jpg 770w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal-305x256.jpg 305w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal-768x644.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal-305x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-RA-Reversal.jpg" data-orig-size="770,646" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-la-ra-reversal/" decoding="async" loading="lazy" src="../images/d0a79320_ECG-Leads-LA-RA-Reversal.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">LA/RA reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick guide to spotting LA/RA reversal</strong></p>
+<ul class="wp-block-list">
+<li>Lead I is completely inverted (P wave, QRS complex and T wave)</li>
+<li>Lead aVR often becomes positive</li>
+<li>There may be marked right axis deviation</li>
+</ul>
+<p><em>LA/RA reversal may simulate <a href="https://litfl.com/dextrocardia-ecg-library/" rel="noopener" target="_blank">dextrocardia</a>. However, in contrast to dextrocardia there is normal R wave progression in the precordial leads.</em></p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal.jpg" rel="noopener" target="_blank"><img alt="la-Lead-reversal" class="wp-image-178653" data-attachment-id="178653" data-comments-opened="1" data-image-caption="&lt;p&gt;LA/RA reversal simulating dextrocardia&lt;/p&gt;
+" data-image-description="&lt;p&gt;la-Lead-reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="la-Lead-reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal.jpg" data-lazy-sizes="auto, (max-width: 942px) 100vw, 942px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal.jpg 942w, https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal-340x120.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal-768x271.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal-340x120.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/la-Lead-reversal.jpg" data-orig-size="942,333" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/la-lead-reversal/" decoding="async" loading="lazy" src="../images/7a3c5a13_la-Lead-reversal.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed.jpg" rel="noopener" target="_blank"><img alt="Lead-reversal-reversed" class="wp-image-178652" data-attachment-id="178652" data-comments-opened="1" data-image-caption="&lt;p&gt;LA/RA reversal reversed&lt;/p&gt;
+" data-image-description="&lt;p&gt;Lead-reversal-reversed&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="Lead-reversal-reversed" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed.jpg" data-lazy-sizes="auto, (max-width: 493px) 100vw, 493px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed.jpg 493w, https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed-340x236.jpg 340w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed-340x236.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Lead-reversal-reversed.jpg" data-orig-size="493,342" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/lead-reversal-reversed/" decoding="async" loading="lazy" src="../images/40ce128b_Lead-reversal-reversed.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-la-ll-reversal"><strong>LA/LL reversal</strong></h5>
+<p>With reversal of the LA and LL electrodes, Einthoven’s triangle rotates 180 degrees vertically around an axis formed by aVR. </p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal LA-LL diagram" class="wp-image-178668" data-attachment-id="178668" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal LA-LL diagram&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal LA-LL diagram" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram.png" data-lazy-sizes="auto, (max-width: 498px) 100vw, 498px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram.png 498w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram-253x256.png 253w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram-100x100.png 100w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram-253x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LA-LL-diagram.png" data-orig-size="498,503" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-la-ll-diagram/" decoding="async" loading="lazy" src="../images/fff7c592_ECG-Lead-reversal-LA-LL-diagram.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>This has the following effects on the ECG:</strong></p>
+<ul class="wp-block-list">
+<li>Lead III becomes inverted</li>
+<li>Leads I and II switch places</li>
+<li>Leads aVL and aVF switch places</li>
+<li>Lead aVR remains unchanged</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal.jpg" rel="noopener" target="_blank"><img alt="ECG Leads LA LL Reversal" class="wp-image-178655" data-attachment-id="178655" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Leads LA LL Reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads LA LL Reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal.jpg" data-lazy-sizes="auto, (max-width: 769px) 100vw, 769px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal.jpg 769w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal-306x256.jpg 306w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal-306x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-LA-LL-Reversal.jpg" data-orig-size="769,644" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-la-ll-reversal/" decoding="async" loading="lazy" src="../images/823ef72c_ECG-Leads-LA-LL-Reversal.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">LA-LL reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick guide to spotting LA/LL reversal</strong></p>
+<ul class="wp-block-list">
+<li>Lead III is completely inverted (P wave, QRS complex and T wave)</li>
+<li>The P-wave is unexpectedly larger in lead I than lead II (it is usually the other way around)</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-ra-ll-reversal"><strong>RA/LL reversal</strong></h5>
+<p>With reversal of the RA and LL electrodes, Einthoven’s triangle rotates 180 degrees vertically around an axis formed by aVL. </p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal RA-LL diagram" class="wp-image-178667" data-attachment-id="178667" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal RA-LL diagram&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal RA-LL diagram" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram.png" data-lazy-sizes="auto, (max-width: 489px) 100vw, 489px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram.png 489w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram-249x256.png 249w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram-249x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-LL-diagram.png" data-orig-size="489,502" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-ra-ll-diagram/" decoding="async" loading="lazy" src="../images/415fc554_ECG-Lead-reversal-RA-LL-diagram.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>This has the following effects on the ECG:</strong></p>
+<ul class="wp-block-list">
+<li>Lead II becomes inverted</li>
+<li>Leads I and III become inverted and switch places</li>
+<li>Leads aVR and aVF switch places</li>
+<li>Lead aVL is unchanged</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal.jpg" rel="noopener" target="_blank"><img alt="ECG Leads RA LL Reversal" class="wp-image-178657" data-attachment-id="178657" data-comments-opened="1" data-image-caption="&lt;p&gt;RA/LL reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads RA LL Reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads RA LL Reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal.jpg" data-lazy-sizes="auto, (max-width: 769px) 100vw, 769px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal.jpg 769w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal-305x256.jpg 305w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal-305x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-RA-LL-Reversal.jpg" data-orig-size="769,645" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-ra-ll-reversal/" decoding="async" loading="lazy" src="../images/d2d54762_ECG-Leads-RA-LL-Reversal.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">RA/LL reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick guide to spotting RA/LL reversal</strong></p>
+<ul class="wp-block-list">
+<li>Leads I, II, III and aVF are all completely inverted (P wave, QRS complex and T wave)</li>
+<li>Lead aVR is upright</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-ra-rl-n-reversal"><strong>RA/RL(N) reversal</strong></h5>
+<p>With reversal of the RA and RL(N) electrodes, Einthoven’s triangle collapses to very thin “slice” with the LA electrode at its apex. </p>
+<ul class="wp-block-list">
+<li>The RA and LL electrodes now record almost identical voltages, making the difference between them negligible (i.e, lead II = zero)</li>
+<li>Lead aVL runs within this thin slice, facing approximately opposite to lead III</li>
+<li>Displacement of the neutral electrode renders leads aVR and aVF mathematically identical, such that they appear exactly alike (but different to the baseline ECG)</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal RA-RL diagram" class="wp-image-178666" data-attachment-id="178666" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal RA-RL diagram&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal RA-RL diagram" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram.png" data-lazy-sizes="auto, (max-width: 491px) 100vw, 491px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram.png 491w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram-284x256.png 284w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram-284x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RA-RL-diagram.png" data-orig-size="491,443" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-ra-rl-diagram/" decoding="async" loading="lazy" src="../images/ef81fcff_ECG-Lead-reversal-RA-RL-diagram.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>RA/RL(N) lead reversal has the following ECG features:</strong></p>
+<ul class="wp-block-list">
+<li>Lead I becomes an inverted lead III</li>
+<li>Lead II records a flat line (zero potential)</li>
+<li>Lead III is unchanged</li>
+<li>Lead aVL approximates an inverted lead III</li>
+<li>Leads aVR and aVF become identical</li>
+</ul>
+<p><em>As the neutral electrode has been moved, the precordial voltages may also be distorted.</em></p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/RA-RL.jpg" rel="noopener" target="_blank"><img alt="ECG Lead reversal RA-RL" class="wp-image-178665" data-attachment-id="178665" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal RA-RL&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal RA-RL" data-large-file="https://litfl.com/wp-content/uploads/2018/08/RA-RL.jpg" data-lazy-sizes="auto, (max-width: 770px) 100vw, 770px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/RA-RL.jpg 770w, https://litfl.com/wp-content/uploads/2018/08/RA-RL-306x256.jpg 306w, https://litfl.com/wp-content/uploads/2018/08/RA-RL-768x642.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/RA-RL-306x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/RA-RL.jpg" data-orig-size="770,644" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ra-rl/" decoding="async" loading="lazy" src="../images/79a9b74c_RA-RL.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick guide to spotting RA/RL(N) reversal</strong></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h3 class="wp-block-heading" id="h-la-rl-n-reversal">LA/RL(N) reversal</h3>
+<p>
+
+With reversal of the LA and RL(N) electrodes, Einthoven’s triangle collapses to very thin “slice” with the RA electrode at its apex.
+</p>
+<ul class="wp-block-list">
+<li>The LA and LL electrodes now record almost identical voltages, making the difference between them negligible (i.e. lead III = zero).</li>
+<li>Lead aVR runs within this thin slice, facing approximately opposite to lead II.</li>
+<li>The displacement of the neutral electrode renders leads aVL and aVF mathematically identical, such that they appear exactly alike (but different to the baseline ECG).</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal LA:RL(N) reversal" class="wp-image-178664" data-attachment-id="178664" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal LA:RL(N) reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal LA:RL(N) reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal.png" data-lazy-sizes="auto, (max-width: 494px) 100vw, 494px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal.png 494w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal-287x256.png 287w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal-287x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-LARLN-reversal.png" data-orig-size="494,440" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-larln-reversal/" decoding="async" loading="lazy" src="../images/00f6d04e_ECG-Lead-reversal-LARLN-reversal.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>LA/RL(N) lead reversal has the following ECG features:</strong></p>
+<ul class="wp-block-list">
+<li>Lead I becomes identical to lead II</li>
+<li>Lead II is unchanged</li>
+<li>Lead III records a flat line (zero potential)</li>
+<li>Lead aVR approximates to an inverted lead II</li>
+<li>Leads aVL and aVF become identical</li>
+</ul>
+<p><em>As the neutral electrode has been moved, the precordial voltages may also be distorted.</em></p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/LA-RL.jpg" rel="noopener" target="_blank"><img alt="LA-RL reversal" class="wp-image-178663" data-attachment-id="178663" data-comments-opened="1" data-image-caption="&lt;p&gt;LA/RL(N) reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;LA-RL reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="LA-RL reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/LA-RL.jpg" data-lazy-sizes="auto, (max-width: 771px) 100vw, 771px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/LA-RL.jpg 771w, https://litfl.com/wp-content/uploads/2018/08/LA-RL-310x256.jpg 310w, https://litfl.com/wp-content/uploads/2018/08/LA-RL-768x634.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/LA-RL-310x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/LA-RL.jpg" data-orig-size="771,636" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/la-rl/" decoding="async" loading="lazy" src="../images/9f5b3f36_LA-RL.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">LA/RL(N) reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick guide to spotting LA/RL(N) reversal</strong></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-bilateral-arm-leg-reversal-la-ll-plus-ra-rl"><strong>Bilateral Arm-Leg Reversal (LA-LL plus RA-RL)</strong></h5>
+<p>If the electrodes on each arm are swopped with their corresponding leg electrode (LA with LL, RA with RL), Einthoven’s triangle collapses to a very thin slice with the LL electrode at its apex. </p>
+<ul class="wp-block-list">
+<li> The RA and LA electrodes (now sitting on adjacent feet) record almost identical voltages, which makes the difference between them negligible (i.e. lead I = zero)</li>
+<li> Leads II, III and aVF all become identical (equivalent to inverted lead III), as they are all now measuring the voltage difference between the left arm and the legs</li>
+<li> The displacement of the neutral electrode renders leads aVL and aVR mathematically identical, such that they appear exactly alike (but different to the baseline ECG)</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal bilateral arm leg reversal diagram" class="wp-image-178662" data-attachment-id="178662" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal bilateral arm leg reversal diagram&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal bilateral arm leg reversal diagram" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram.png" data-lazy-sizes="auto, (max-width: 511px) 100vw, 511px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram.png 511w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram-292x256.png 292w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram-292x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram.png" data-orig-size="511,448" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-bilateral-arm-leg-reversal-diagram/" decoding="async" loading="lazy" src="../images/a622ffa0_ECG-Lead-reversal-bilateral-arm-leg-reversal-diagram.png" style="max-width:100%;height:auto;"/></a></figure>
+<p><strong>Bilateral arm-leg reversal has the following ECG features:</strong></p>
+<ul class="wp-block-list">
+<li>Lead I records a flat line (zero potential)</li>
+<li>Lead II approximates an inverted lead III</li>
+<li>Lead III is inverted</li>
+<li>aVR and aVL become identical</li>
+<li>aVF looks like negative lead III</li>
+</ul>
+<p><em>As the neutral electrode has been moved, the precordial voltages may also be distorted.</em></p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal.jpg" rel="noopener" target="_blank"><img alt="Bilateral arm-leg reversal" class="wp-image-178660" data-attachment-id="178660" data-comments-opened="1" data-image-caption="&lt;p&gt;Bilateral arm-leg reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;Bilateral arm-leg reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="bilateral-arm-leg-reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal.jpg" data-lazy-sizes="auto, (max-width: 750px) 100vw, 750px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal.jpg 750w, https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal-291x256.jpg 291w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal-291x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/bilateral-arm-leg-reversal.jpg" data-orig-size="750,659" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/bilateral-arm-leg-reversal/" decoding="async" loading="lazy" src="../images/caf667f1_bilateral-arm-leg-reversal.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Bilateral arm-leg reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>Quick Guide To Spotting Bilateral Arm-Leg Reversal</strong></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-ll-rl-n-reversal"><strong>LL/RL(N) reversal</strong></h5>
+<ul class="wp-block-list">
+<li>With reversal of the lower limb electrodes, Einthoven’s triangle is preserved as the electrical signals from each leg are virtually identical.</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL.png" rel="noopener" target="_blank"><img alt="ECG Lead reversal RL-LL" class="wp-image-178659" data-attachment-id="178659" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Lead reversal RL-LL&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Lead reversal RL-LL" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL.png" data-lazy-sizes="auto, (max-width: 499px) 100vw, 499px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL.png 499w, https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL-251x256.png 251w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL-251x256.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Lead-reversal-RL-LL.png" data-orig-size="499,509" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-lead-reversal-rl-ll/" decoding="async" loading="lazy" src="../images/44dfe301_ECG-Lead-reversal-RL-LL.png" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>The ECG is therefore unchanged.</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/LL-RL.jpg" rel="noopener" target="_blank"><img alt="ECG Leads LL-RL reversal" class="wp-image-178658" data-attachment-id="178658" data-comments-opened="1" data-image-caption="&lt;p&gt;LL/RL(N) reversal&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads LL-RL reversal&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads LL-RL reversal" data-large-file="https://litfl.com/wp-content/uploads/2018/08/LL-RL.jpg" data-lazy-sizes="auto, (max-width: 766px) 100vw, 766px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/LL-RL.jpg 766w, https://litfl.com/wp-content/uploads/2018/08/LL-RL-307x256.jpg 307w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/LL-RL-307x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/LL-RL.jpg" data-orig-size="766,639" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ll-rl/" decoding="async" loading="lazy" src="../images/f53cb5f3_LL-RL.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">LL/RL(N) reversal</figcaption></figure>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" rel="noopener" target="_blank"><img alt="ECG Leads Baseline ECG" class="wp-image-178651" data-attachment-id="178651" data-comments-opened="1" data-image-caption="&lt;p&gt;Baseline ECG&lt;/p&gt;
+" data-image-description="&lt;p&gt;ECG Leads Baseline ECG&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Leads Baseline ECG" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-lazy-sizes="auto, (max-width: 767px) 100vw, 767px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg 767w, https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg 303w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG-303x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Leads-Baseline-ECG.jpg" data-orig-size="767,648" data-permalink="https://litfl.com/ecg-limb-lead-reversal-ecg-library/ecg-leads-baseline-ecg/" decoding="async" loading="lazy" src="../images/955edda4_ECG-Leads-Baseline-ECG.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Baseline ECG</figcaption></figure>
+<p><strong>How to spot LL/RL(N) reversal</strong></p>
+<p><em>But don’t worry, it won’t make any difference to your ECG interpretation. </em></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-summary-the-kiss-principle"><strong>Summary – The KISS Principle</strong></h5>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle.jpg" rel="noopener" target="_blank"><img alt="Lead-Reversal KISS principle" class="wp-image-178690" data-attachment-id="178690" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;Lead-Reversal KISS principle&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="Lead-Reversal KISS principle" data-large-file="https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle.jpg" data-lazy-sizes="auto, (max-width: 564px) 100vw, 564px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle.jpg 564w, https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle-340x147.jpg 340w" data-medium-file="https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle-340x147.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/10/Lead-Reversal-KISS-principle.jpg" data-orig-size="564,244" data-permalink="https://litfl.com/the-power-of-social-media-leads-to-reversal/lead-reversal-kiss-principle/" decoding="async" loading="lazy" src="../images/14533f43_Lead-Reversal-KISS-principle.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li><strong>RA</strong>—right arm; <strong>LA</strong>—left arm; <strong>LL</strong>—left leg;</li>
+<li><strong>Clockwise rotation</strong>: RA→LA→LL→RA; </li>
+<li><strong>Anti-clockwise rotation</strong>: RA→LL→LA→RA.</li>
+<li>The (-) sign signifies that the respective lead is inverted</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-references">References</h5>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-advanced-reading">Advanced Reading</h5>
+<p>Online</p>
+<p>Textbooks</p>
+<ul class="wp-block-list" id="block-f25c810a-cf52-46e9-893c-6d63677e3592">
+<li>Zimmerman FH. <a href="https://www.amazon.com/ECG-Core-Curriculum-Franklin-Zimmerman/dp/0071785213?&amp;_encoding=UTF8&amp;tag=lifinthefas-20&amp;linkCode=ur2&amp;linkId=cbbbac4ca2d06e45c89a0c54ae2625ba&amp;camp=1789&amp;creative=9325" rel="noopener" target="_blank">ECG Core Curriculum</a>. 2023</li>
+<li>Mattu A, Berberian J, Brady WJ. <a href="https://www.amazon.com/Emergency-ECGs-Case-Based-Review-Interpretations/dp/1929854668/?&amp;_encoding=UTF8&amp;tag=lifinthefas-20&amp;linkCode=ur2&amp;linkId=4b7f6d19c46cc3419124133fcca9435c&amp;camp=1789&amp;creative=9325" rel="noopener" target="_blank">Emergency ECGs: Case-Based Review and Interpretations</a>, 2022</li>
+<li>Straus DG, Schocken DD. <a href="https://www.amazon.com/gp/product/1496397452/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1496397452&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=2d0818fa36353cc6412603ee196d1b85" rel="noopener" target="_blank">Marriott’s Practical Electrocardiography</a> 13e, 2021</li>
+<li>Brady WJ, Lipinski MJ et al. <a href="https://www.amazon.com/gp/product/1118754557/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1118754557&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=b8eca6505a3a817a13bdfdad54ec388d" rel="noopener" target="_blank">Electrocardiogram in Clinical Medicine</a>. 1e, 2020</li>
+<li>Mattu A, Tabas JA, Brady WJ. <a href="https://www.amazon.com/gp/product/1732748608/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1732748608&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=66a02ee50cb9ecda3ed11bb076e6840b" rel="noopener" target="_blank">Electrocardiography in Emergency, Acute, and Critical Care</a>. 2e, 2019</li>
+<li>Hampton J, Adlam D. <a href="https://www.amazon.co.uk/ECG-Made-Practical-7e/dp/0702074608/?&amp;_encoding=UTF8&amp;tag=l0534-21&amp;linkCode=ur2&amp;linkId=b0bc3655341b3da8bf92bd7ec74a9218&amp;camp=1634&amp;creative=6738" rel="noopener" target="_blank">The ECG Made Practical</a> 7e, 2019</li>
+<li>Kühn P, Lang C, Wiesbauer F. <a href="https://amzn.to/3XBND1k" rel="noopener" target="_blank">ECG Mastery: The Simplest Way to Learn the ECG</a>. 2015</li>
+<li>Grauer K. <a href="https://www.amazon.com/gp/product/B00HX29ZAO/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=B00HX29ZAO&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=c79de39bfbd09128309011aeab2e9774" rel="noopener" target="_blank">ECG Pocket Brain (Expanded)</a> 6e, 2014</li>
+<li>Surawicz B, Knilans T. <a href="https://www.amazon.com/gp/product/1416037748/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1416037748&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=6393f6e2ba0b73b983fe950b6cf96f32" rel="noopener" target="_blank">Chou’s Electrocardiography in Clinical Practice: Adult and Pediatric</a> 6e, 2008</li>
+<li>Chan TC. <a href="https://amzn.to/2QI04Eb" rel="noopener" target="_blank">ECG in Emergency Medicine and Acute Care</a> 1e, 2004</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-litfl-further-reading">LITFL Further Reading</h5>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<p class="molongui-clearfix"></p><div class="m-a-box" data-author-archived="" data-author-id="29" data-author-type="user" data-box-layout="slim" data-box-position="below" data-multiauthor="true"><div class="m-a-box-container"><div class="m-a-box-tab m-a-box-content m-a-box-profile" data-author-ref="user-29" data-profile-layout="layout-1" itemid="https://litfl.com/author/edward-burns/" itemscope="" itemtype="https://schema.org/Person"><p class="m-a-box-content-top"></p><div class="m-a-box-content-middle"><div class="m-a-box-item m-a-box-data"><div class="m-a-box-bio" itemprop="description"><p>Emergency Physician in Prehospital and Retrieval Medicine in Sydney, Australia. He has a passion for ECG interpretation and medical education | <a href="https://litfl.com/ecg-library/" rel="noopener" target="_blank">ECG Library</a> |</p></div></div></div><p class="m-a-box-content-bottom"></p></div></div></div>
+<p class="molongui-clearfix"></p><div class="m-a-box" data-author-archived="" data-author-id="52" data-author-type="user" data-box-layout="slim" data-box-position="below" data-multiauthor="true"><div class="m-a-box-container"><div class="m-a-box-tab m-a-box-content m-a-box-profile" data-author-ref="user-52" data-profile-layout="layout-1" itemid="https://litfl.com/author/robertwbuttner/" itemscope="" itemtype="https://schema.org/Person"><p class="m-a-box-content-top"></p><div class="m-a-box-content-middle"><div class="m-a-box-item m-a-box-data"><div class="m-a-box-bio" itemprop="description"><p>MBBS DDU (Emergency) CCPU. Adult/Paediatric Emergency Medicine Advanced Trainee in Melbourne, Australia. Special interests in diagnostic and procedural ultrasound, medical education, and ECG interpretation. Co-creator of the LITFL <a href="https://litfl.com/ecg-library/" rel="noopener" target="_blank">ECG Library</a>. Twitter: <a href="https://x.com/rob_buttner" rel="noopener" target="_blank">@rob_buttner</a></p></div></div></div><p class="m-a-box-content-bottom"></p></div></div></div><p class="litfl-30c19c53210c7d39ffb5642474b6fff0 litfl-medmastery-after-content" id="litfl-30c19c53210c7d39ffb5642474b6fff0"></p> </div>
+</div></body>
+</div>
+
+<hr>
+<p style="font-size:.75rem;color:#aaa;text-align:center;">
+  Content © <a href="https://litfl.com" target="_blank">litfl.com</a> —
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>
+</p>
+
+<a id="back-to-top" href="#" title="Back to top" aria-label="Back to top">↑</a>
+<script>
+(function() {
+  var btn = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function() {
+    btn.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

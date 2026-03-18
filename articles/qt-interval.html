@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QT Interval — LITFL ECG</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="topnav">
+  <a href="../index.html">🏠 Home</a>
+  <span class="sep">|</span>
+  <span style="background:#0d4f3c;padding:2px 7px;border-radius:3px;
+               font-size:.7rem;font-weight:700;letter-spacing:.04em;
+               text-transform:uppercase;">WAVES, INTERVALS & SEGMENTS</span>
+  <span class="sep" style="margin-left:auto;">|</span>
+  <a href="pr-segment.html">← PR Segment</a>
+  <span class="sep">·</span>
+  <a href="st-segment.html">ST Segment →</a>
+</nav>
+
+<div class="article-header" style="border-left-color:#0d4f3c;">
+  <h1>QT Interval</h1>
+  <a class="source-link" href="https://litfl.com/qt-interval-ecg-library/" target="_blank" rel="noopener">https://litfl.com/qt-interval-ecg-library/</a>
+</div>
+
+<div class="article-body">
+<body><div><article class="post-176670 post type-post status-publish format-standard has-post-thumbnail hentry category-ecg-basics category-ecg-library tag-bazett-formula tag-corrected-qt-interval tag-ecg-basics tag-ecg-interval tag-ecg-library tag-framingham-formula tag-fridericia-formula tag-henry-cuthbert-bazett tag-hodges-formula tag-louis-sigurd-fridericia tag-prolonged-qtc tag-q-t-interval tag-qt-interval tag-qtc tag-short-qt-syndrome tag-short-qtc" id="post-176670">
+<p class="hero-section is-width-constrained" data-type="type-1">
+</p>
+<div class="entry-content is-layout-flow">
+<h4 class="wp-block-heading" id="h-definition">Definition</h4>
+<div class="ub-styled-box ub-bordered-box wp-block-ub-styled-box" id="ub-styled-box-b9788d18-6399-4593-9605-6e5f4bd0a4ad">
+<ul class="wp-block-list" id="ub-styled-box-bordered-content-">
+<li>Time from the start of the Q wave to the end of the T wave</li>
+<li>Represents time taken for ventricular depolarisation and repolarisation, effectively the period of ventricular systole from ventricular isovolumetric contraction to isovolumetric relaxation</li>
+</ul>
+</div>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/10/ECG-waves-segments-and-intervals-LITFL-ECG-library-3.jpg" rel="noopener" target="_blank"><img alt="ECG basics: waves, segments and intervals LITFL ECG library" class="wp-image-180064" data-attachment-id="180064" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG basics: waves, segments and intervals LITFL ECG library&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG basics: waves, segments and intervals LITFL ECG library" data-large-file="https://litfl.com/wp-content/uploads/2018/10/ECG-waves-segments-and-intervals-LITFL-ECG-library-3.jpg" data-medium-file="https://litfl.com/wp-content/uploads/2018/10/ECG-waves-segments-and-intervals-LITFL-ECG-library-3-340x204.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/10/ECG-waves-segments-and-intervals-LITFL-ECG-library-3.jpg" data-orig-size="1000,601" data-permalink="https://litfl.com/st-segment-ecg-library/ecg-waves-segments-and-intervals-litfl-ecg-library-3-2/" decoding="async" fetchpriority="high" loading="lazy" src="../images/5ac96256_ECG-waves-segments-and-intervals-LITFL-ECG-library-3.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dotted gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-the-qt-interval-is-inversely-proportional-to-heart-rate">The QT interval is inversely proportional to heart rate:</h5>
+<ul class="wp-block-list">
+<li>The QT interval <em>shortens</em> at faster heart rates</li>
+<li>The QT interval <em>lengthens</em> at slower heart rates</li>
+<li>An abnormally prolonged QT is associated with an increased risk of ventricular arrhythmias, especially <a href="https://litfl.com/polymorphic-vt-and-torsades-de-pointes-tdp/" rel="noopener" target="_blank">Torsades de Pointes</a></li>
+<li><a href="https://litfl.com/short-qt-syndrome-ecg-library/" rel="noopener" target="_blank">Congenital short QT syndrome</a>  has been found to be associated with an increased risk of paroxysmal  atrial and ventricular fibrillation and sudden cardiac death</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dotted gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-how-to-measure-the-qt-interval">How to measure the QT interval</h5>
+<ul class="wp-block-list">
+<li>The QT interval is usually measured in either lead II or V5-6, however the lead with the longest measurement should be used</li>
+<li>Several successive beats should be measured, with the maximum interval taken</li>
+<li>Large U waves (&gt; 1mm) that are fused to the T wave should be included in the measurement</li>
+<li>Smaller U waves and those that are separate from the T wave should be excluded</li>
+<li>The <em>maximum slope intercept method</em> is used to define the end of the T wave (see below)</li>
+</ul>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection.png" rel="noopener" target="_blank"><img alt="QT interval with u waves maximum T wave slope intersection" class="wp-image-179364" data-attachment-id="179364" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;QT interval with u waves maximum T wave slope intersection&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="QT interval with u waves maximum T wave slope intersection" data-large-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection-1024x472.png" data-lazy-sizes="(max-width: 1024px) 100vw, 1024px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection-1024x472.png 1024w, https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection-340x157.png 340w, https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection-768x354.png 768w, https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection.png 1200w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection-340x157.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-with-u-waves-maximum-T-wave-slope-intersection.png" data-orig-size="1200,553" data-permalink="https://litfl.com/qt-interval-ecg-library/qt-interval-with-u-waves-maximum-t-wave-slope-intersection/" decoding="async" loading="lazy" src="../images/22af3757_QT-interval-with-u-waves-maximum-T-wave-slope-intersection.png" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption"><strong>Left, middle: </strong>Smaller U waves and those that are separate from the T wave should be excluded from measurements<br/><strong>Right: </strong>Large U waves that are fused to the T wave should be included in measurements</figcaption></figure>
+<p>The QT interval is defined from the beginning of the QRS complex to the end of the T wave. The maximum slope intercept method defines the end of the T wave as the intercept between the isoelectric line with the tangent drawn through the maximum down slope of the T wave (left). </p>
+<p>When notched T waves are present (right), the QT interval is measured from the beginning of the QRS complex to the intersection point between the isoelectric line and the tangent drawn from the maximum down slope of the second notch.</p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-corrected-qt-interval-qtc">Corrected QT interval (QTc)</h5>
+<ul class="wp-block-list">
+<li>The corrected QT interval (QTc) <em>estimates</em> the QT interval at a standard heart rate of 60 bpm</li>
+<li>This allows comparison of QT values over time at different heart rates and improves detection of patients at increased risk of arrhythmias</li>
+</ul>
+<p>There are multiple formulas used to estimate QTc. It is not clear which formula is the most useful:</p>
+<div class="ub-styled-box ub-bordered-box wp-block-ub-styled-box" id="ub-styled-box-1e1f7460-122b-418e-82d4-3eb1b871b2b5">
+<ul class="wp-block-list" id="block-ea7d8ece-f052-486e-ae9a-e97b5353f60e">
+<li><a href="https://litfl.com/bazett-formula/" rel="noopener" target="_blank">Bazett formula</a>: QT<sub>C</sub> = QT / √ RR</li>
+<li><a href="https://litfl.com/fridericia-formula/" rel="noopener" target="_blank">Fridericia formula</a>: QT<sub>C</sub> = QT / RR <sup>1/3</sup></li>
+<li><strong>Framingham formula: </strong>QT<sub>C</sub> = QT + 0.154 (1 – RR)</li>
+<li><strong>Hodges formula: </strong>QT<sub>C</sub> = QT + 1.75 (heart rate – 60)</li>
+</ul>
+</div>
+<p><em><strong>Note</strong></em>: The RR interval is given in seconds (RR interval = 60 / heart rate).</p>
+<ul class="wp-block-list">
+<li>Bazett and Fridericia are logarithmic corrections whereas Hodges and Framingham are linear correction formulae</li>
+<li><a href="https://litfl.com/henry-cuthbert-bazett/" rel="noopener" target="_blank">Henry Cuthbert Bazett</a> derived his formula in 1920. <a href="https://litfl.com/bazett-formula/" rel="noopener" target="_blank">Bazett formula</a> is the most commonly used due to its simplicity. It over-corrects at heart rates &gt; 100 bpm and under-corrects at heart rates &lt; 60 bpm, but provides an adequate correction for heart rates ranging from 60 – 100 bpm</li>
+<li><a href="https://litfl.com/louis-sigurd-fridericia/" rel="noopener" target="_blank">Louis Sigurd Fridericia</a> derived his formula in 1920 from 50 healthy individuals aged 3 to 81 years old. <a href="https://litfl.com/fridericia-formula/" rel="noopener" target="_blank">Fredericia formula</a> is the observed QT interval divided by cube root of RR interval, in seconds</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pubmed/16436843" rel="noopener" target="_blank">Charbit B et al</a> studied 108 patients and found that automatic QT correction using Bazett formula had a sensitivity for detection of QT prolongation of 54% while automatic QT correction using Fridericia formula had 100% sensitivity</li>
+<li>At heart rates outside of the 60 – 100 bpm range, the Fridericia or Framingham corrections are more accurate and should be used instead [<a href="https://pubmed.ncbi.nlm.nih.gov/1519533/" rel="noopener" target="_blank">Framingham heart study, 1992</a>]</li>
+<li>If an ECG is fortuitously captured while the patient’s heart rate is 60 bpm, the absolute QT interval should be used instead!</li>
+</ul>
+<p>Fortunately, there are now multiple phone apps that will calculate QTc for you, for example <a href="https://www.mdcalc.com/" rel="noopener" target="_blank">MDCalc.com</a> has a quick and easy <a href="https://www.mdcalc.com/corrected-qt-interval-qtc" rel="noopener" target="_blank">QTc calculator</a> that is free to use.</p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dotted gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-normal-qtc-values">Normal QTc values</h5>
+<ul class="wp-block-list">
+<li>QTc is prolonged if &gt; 440ms in men or &gt; 460ms in women</li>
+<li>QTc &gt; 500 is associated with an increased risk of torsades de pointes</li>
+<li>QTc is abnormally short if &lt; 350ms</li>
+<li>A useful rule of thumb is that a normal QT is less than half the preceding RR interval</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h4 class="wp-block-heading" id="h-causes-of-a-prolonged-qtc-gt-440ms">Causes of a prolonged QTc (&gt;440ms)</h4>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-hypokalaemia">Hypokalaemia</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9.jpg" rel="noopener" target="_blank"><img alt="ECG Hypokalaemia QTc 500 potassium 1.9" class="wp-image-177039" data-attachment-id="177039" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Hypokalaemia QTc 500 potassium 1.9&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Hypokalaemia QTc 500 potassium 1.9" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9.jpg" data-lazy-sizes="(max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9-340x213.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9-768x480.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9-340x213.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Hypokalaemia-QTc-500-potassium-1.9.jpg" data-orig-size="1000,625" data-permalink="https://litfl.com/qt-interval-ecg-library/hypokalaemia-qtc-500-potassium-1-9/" decoding="async" loading="lazy" src="../images/7241dbe9_Hypokalaemia-QTc-500-potassium-1.9.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>Apparent QTc 500ms</li>
+<li>There are prominent U waves in precordial leads</li>
+<li>This patient had a K of 1.9</li>
+<li><a href="https://litfl.com/hypokalaemia-ecg-library/" rel="noopener" target="_blank">Hypokalaemia</a> causes apparent QTc prolongation in the limb leads (due to T-U fusion) with prominent U waves in the precordial leads.</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-hypomagnesaemia">Hypomagnesaemia</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510.jpg" rel="noopener" target="_blank"><img alt="ECG Hypomagnesaemia prolonged QTc 510" class="wp-image-177040" data-attachment-id="177040" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Hypomagnesaemia prolonged QTc 510&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Hypomagnesaemia prolonged QTc 510" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510.jpg" data-lazy-sizes="auto, (max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510-340x156.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510-768x353.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510-340x156.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Hypomagnesaemia-QTc-510.jpg" data-orig-size="1000,460" data-permalink="https://litfl.com/qt-interval-ecg-library/hypomagnesaemia-qtc-510/" decoding="async" loading="lazy" src="../images/f9d7211f_Hypomagnesaemia-QTc-510.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-hypocalcaemia">Hypocalcaemia</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc.jpg" rel="noopener" target="_blank"><img alt="ECG Hypocalcaemia prolonged QTc" class="wp-image-177042" data-attachment-id="177042" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Hypocalcaemia prolonged QTc&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Hypocalcaemia prolonged QTc" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc.jpg" data-lazy-sizes="auto, (max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc-340x151.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc-768x340.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc-340x151.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Hypocalcaemia-peolonged-QTc.jpg" data-orig-size="1000,443" data-permalink="https://litfl.com/qt-interval-ecg-library/hypocalcaemia-peolonged-qtc/" decoding="async" loading="lazy" src="../images/1297cbb0_Hypocalcaemia-peolonged-QTc.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>QTc 510ms due to hypocalcaemia</li>
+<li><a href="https://litfl.com/hypocalcaemia-ecg-library/" rel="noopener" target="_blank">Hypocalcaemia</a> typically prolongs the ST segment, leaving the T wave unchanged</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-hypothermia">Hypothermia</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc.jpg" rel="noopener" target="_blank"><img alt="ECG hypothermia prolonged QTc" class="wp-image-177043" data-attachment-id="177043" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG hypothermia prolonged QTc&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG hypothermia prolonged QTc" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc.jpg" data-lazy-sizes="auto, (max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc-340x185.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc-768x418.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc-340x185.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-hypothermia-prolonged-QTc.jpg" data-orig-size="1000,544" data-permalink="https://litfl.com/qt-interval-ecg-library/ecg-hypothermia-prolonged-qtc/" decoding="async" loading="lazy" src="../images/44583ff6_ECG-hypothermia-prolonged-QTc.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>QTc 620 ms due to severe hypothermia</li>
+<li>Severe <a href="https://litfl.com/hypothermia-ecg-library/" rel="noopener" target="_blank">hypothermia</a> can cause marked QTc prolongation, often in association with bradyarrhythmias (especially slow AF), <a href="https://litfl.com/osborn-wave-j-wave-ecg-library/" rel="noopener" target="_blank">Osborn waves</a> and shivering artefact</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-myocardial-ischaemia">Myocardial Ischaemia</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc.jpg" rel="noopener" target="_blank"><img alt="ECG AMI anteroseptal Prolonged Qtc" class="wp-image-177044" data-attachment-id="177044" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG AMI anteroseptal Prolonged Qtc&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG AMI anteroseptal Prolonged Qtc" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc.jpg" data-lazy-sizes="auto, (max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc-340x168.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc-768x379.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc-340x168.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-AMI-anteroseptal-Prolonged-Qtc.jpg" data-orig-size="1000,494" data-permalink="https://litfl.com/qt-interval-ecg-library/ecg-ami-anteroseptal-prolonged-qtc/" decoding="async" loading="lazy" src="../images/8e39d839_ECG-AMI-anteroseptal-Prolonged-Qtc.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-raised-icp">Raised ICP</h5>
+<figure class="wp-block-image aligncenter size-large"><a href="https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI.jpg" rel="noopener" target="_blank"><img alt="ECG SAH Prolonged QTc TWI" class="wp-image-177046" data-attachment-id="177046" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG SAH Prolonged QTc TWI&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG SAH Prolonged QTc TWI" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI.jpg" data-lazy-sizes="auto, (max-width: 1000px) 100vw, 1000px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI.jpg 1000w, https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI-340x165.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI-768x372.jpg 768w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI-340x165.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-SAH-Prolonged-QTc-TWI.jpg" data-orig-size="1000,484" data-permalink="https://litfl.com/qt-interval-ecg-library/ecg-sah-prolonged-qtc-twi/" decoding="async" loading="lazy" src="../images/649fc438_ECG-SAH-Prolonged-QTc-TWI.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>QTc 630ms with widespread T wave inversion due to <a href="https://litfl.com/raised-intracranial-pressure-ecg-library/" rel="noopener" target="_blank">subarachnoid haemorrhage</a></li>
+<li>A sudden rise in intracranial pressure (e.g. due to subarachnoid  haemorrhage) may produce characteristic T wave changes (‘cerebral T  waves’): widespread, deep T wave inversions with a prolonged QTc</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-congenital-long-qt-syndrome">Congenital Long QT Syndrome</h5>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2.jpg" rel="noopener" target="_blank"><img alt="Congenital Long QT Syndrome ECG LQTS 2" class="wp-image-177045" data-attachment-id="177045" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;Congenital Long QT Syndrome ECG LQTS 2&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="Congenital Long QT Syndrome ECG LQTS 2" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2.jpg" data-lazy-sizes="auto, (max-width: 638px) 100vw, 638px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2.jpg 638w, https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2-340x203.jpg 340w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2-340x203.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-Long-QT-Syndrome-ECG-LQTS-2.jpg" data-orig-size="638,381" data-permalink="https://litfl.com/qt-interval-ecg-library/congenital-long-qt-syndrome-ecg-lqts-2/" decoding="async" loading="lazy" src="../images/9eb537bc_Congenital-Long-QT-Syndrome-ECG-LQTS-2.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>QTc 550ms due to congenital long QT syndrome</li>
+<li>There are several congenital disorders of ion channels that produce a long QT syndrome and are associated with increased risk of <a href="https://litfl.com/polymorphic-vt-and-torsades-de-pointes-tdp/" rel="noopener" target="_blank">torsades de pointes</a> and sudden cardiac death</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-2"></p><hr/>
+<h4 class="wp-block-heading" id="h-causes-of-a-short-qtc-lt-350ms">Causes of a short QTc (&lt;350ms)</h4>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-hypercalcaemia">Hypercalcaemia</h5>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia.jpg" rel="noopener" target="_blank"><img alt="ECG Short QT Hypercalcaemiaa" class="wp-image-177047" data-attachment-id="177047" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Short QT Hypercalcaemiaa&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Short QT Hypercalcaemiaa" data-large-file="https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia.jpg" data-lazy-sizes="auto, (max-width: 673px) 100vw, 673px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia.jpg 673w, https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia-340x137.jpg 340w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia-340x137.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/short_qt_hypercalcaemia.jpg" data-orig-size="673,271" data-permalink="https://litfl.com/qt-interval-ecg-library/short_qt_hypercalcaemia/" decoding="async" loading="lazy" src="../images/a7992494_short_qt_hypercalcaemia.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>Marked shortening of the QTc (260ms) due to hypercalcaemia</li>
+<li><a href="https://litfl.com/hypercalcaemia-ecg-library/" rel="noopener" target="_blank">Hypercalcaemia</a> leads to shortening of the ST segment and may be associated with the appearance of Osborne waves</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-congenital-short-qt-syndrome">Congenital short QT syndrome</h5>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS.jpg" rel="noopener" target="_blank"><img alt="Congenital short QT syndrome SQTS" class="wp-image-177048" data-attachment-id="177048" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;Congenital short QT syndrome SQTS&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="Congenital short QT syndrome SQTS" data-large-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS.jpg" data-lazy-sizes="auto, (max-width: 600px) 100vw, 600px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS.jpg 600w, https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS-340x159.jpg 340w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS-340x159.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/Congenital-short-QT-syndrome-SQTS.jpg" data-orig-size="600,281" data-permalink="https://litfl.com/qt-interval-ecg-library/congenital-short-qt-syndrome-sqts/" decoding="async" loading="lazy" src="../images/38513def_Congenital-short-QT-syndrome-SQTS.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<ul class="wp-block-list">
+<li>Very short QTc (280ms) with tall, peaked T waves due to congenital short QT syndrome</li>
+<li><a href="https://litfl.com/short-qt-syndrome-ecg-library/" rel="noopener" target="_blank">Congenital short QT syndrome (SQTS)</a> is an autosomal dominant inherited disorder of potassium channels associated with an increased risk of paroxysmal atrial and ventricular fibrillation and sudden cardiac death</li>
+<li>The main ECG changes are very short QTc (&lt;300-350ms) with tall, peaked T waves</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-short-qt-syndrome-may-be-suggested-by-the-presence-of">Short QT syndrome may be suggested by the presence of:</h5>
+<ul class="wp-block-list">
+<li>Lone atrial fibrillation in young adults</li>
+<li>Family member with a short QT interval</li>
+<li>Family history of sudden cardiac death</li>
+<li>ECG showing QTc &lt; 350 ms with tall, peaked T waves</li>
+<li>Failure of the QT interval to increase as the heart rate slows</li>
+</ul>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811207/pdf/ipej100086-00.pdf" rel="noopener" target="_blank"><img alt="SQTS ECG complex Crotti et al" class="wp-image-177049" data-attachment-id="177049" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;SQTS ECG complex Crotti et al&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="SQTS ECG complex Crotti et al" data-large-file="https://litfl.com/wp-content/uploads/2018/08/SQTS-ECG-complex-Crotti-et-al.jpg" data-lazy-sizes="auto, (max-width: 500px) 100vw, 500px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/SQTS-ECG-complex-Crotti-et-al.jpg 500w, https://litfl.com/wp-content/uploads/2018/08/SQTS-ECG-complex-Crotti-et-al-323x256.jpg 323w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/SQTS-ECG-complex-Crotti-et-al-323x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/SQTS-ECG-complex-Crotti-et-al.jpg" data-orig-size="500,396" data-permalink="https://litfl.com/qt-interval-ecg-library/sqts-ecg-complex-crotti-et-al/" decoding="async" loading="lazy" src="../images/43701951_SQTS-ECG-complex-Crotti-et-al.jpg" style="max-width:100%;height:auto;"/></a><figcaption class="wp-element-caption">Very short QT (&lt; 300ms) with peaked T waves in two patients with SQTS</figcaption></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-digoxin">Digoxin</h5>
+<figure class="wp-block-image size-large"><img alt="ECG Digoxin short QT" class="wp-image-177050" data-attachment-id="177050" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;ECG Digoxin short QT&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="ECG Digoxin short QT" data-large-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT-1024x505.jpg" data-lazy-sizes="auto, (max-width: 1024px) 100vw, 1024px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT-1024x505.jpg 1024w, https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT-340x168.jpg 340w, https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT-768x379.jpg 768w, https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT.jpg 1155w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT-340x168.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/ECG-Digoxin-short-CT.jpg" data-orig-size="1155,570" data-permalink="https://litfl.com/qt-interval-ecg-library/ecg-digoxin-short-ct/" decoding="async" loading="lazy" src="../images/9876206f_ECG-Digoxin-short-CT-1024x505.jpg" style="max-width:100%;height:auto;"/><figcaption class="wp-element-caption">Short QT interval due to digoxin (QT 260 ms, QTc 320ms approx)</figcaption></figure>
+<p><a href="https://litfl.com/digoxin-effect-ecg-library/" rel="noopener" target="_blank">Digoxin</a> produces a relative shortening of the QT interval, along with downward sloping ST segment depression in the lateral leads (‘reverse tick’ appearance), widespread T-wave flattening and inversion, and a multitude of arrhythmias (ventricular ectopy, atrial tachycardia with block, sinus bradycardia, regularized AF, any type of AV block).</p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-2"></p><hr/>
+<h4 class="wp-block-heading" id="h-qt-interval-scale">QT interval scale</h4>
+<p class="has-regular-font-size"><a href="http://library.tasmc.org.il/wwwnew/Staff_Publications/publications%202009/viskin.pdf" rel="noopener" target="_blank">Viskin (2009)</a> proposes the use of a ‘QT interval scale’ to aid diagnosis of patients with short and long QT syndromes (once reversible causes have been excluded):
+
+</p>
+<figure class="wp-block-image aligncenter is-resized"><a href="https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale.jpg" rel="noopener" target="_blank"><img alt="QT interval scale" class="wp-image-177038" data-attachment-id="177038" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;QT interval scale&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="QT interval scale" data-large-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale.jpg" data-lazy-sizes="auto, (max-width: 600px) 100vw, 600px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale.jpg 600w, https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale-299x256.jpg 299w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale-299x256.jpg" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/QT-interval-scale.jpg" data-orig-size="600,513" data-permalink="https://litfl.com/qt-interval-ecg-library/qt-interval-scale/" decoding="async" loading="lazy" src="../images/c825a783_QT-interval-scale.jpg" style="max-width:100%;height:auto;"/></a></figure>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-solid gb-spacer-divider gb-divider-size-2"></p><hr/>
+<h4 class="wp-block-heading" id="h-drug-induced-qt-prolongation-and-torsades">Drug-induced QT-Prolongation and Torsades</h4>
+<p class="has-regular-font-size">In the context of acute poisoning with QT-prolonging agents, the risk of TdP is better described by the <em>absolute</em> rather than <em>corrected</em> QT.</p>
+<ul class="wp-block-list">
+<li>More precisely, the risk of TdP is determined by considering both the <strong>absolute QT interval</strong> and the <strong>simultaneous</strong> <strong>heart rate</strong> (i.e. on the same ECG tracing).</li>
+<li>These values are then plotted on the <strong>QT nomogram</strong> (developed by <a href="https://academic.oup.com/qjmed/article/100/10/609/1523194" rel="noopener" target="_blank">Chan et al</a>) to determine whether the patient is at risk of TdP.</li>
+<li>The QT nomogram is a clinically relevant risk assessment tool that predicts arrhythmogenic risk for drug-induced QT prolongation can be used for risk stratification</li>
+<li>A QT interval-heart rate pair that plots <em>above the line</em> indicates the patient is at risk of TdP.</li>
+</ul>
+<figure class="wp-block-image size-large"><img alt="QT nomogram risk stratification for torsades de pointes" class="wp-image-177036" data-attachment-id="177036" data-comments-opened="1" data-image-caption="" data-image-description="&lt;p&gt;QT nomogram risk stratification for torsades de pointes&lt;/p&gt;
+" data-image-meta='{"aperture":"0","credit":"","camera":"","caption":"","created_timestamp":"0","copyright":"","focal_length":"0","iso":"0","shutter_speed":"0","title":"","orientation":"0"}' data-image-title="QT nomogram risk stratification for torsades de pointes" data-large-file="https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes-1024x595.png" data-lazy-sizes="auto, (max-width: 1024px) 100vw, 1024px" data-lazy-srcset="https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes-1024x595.png 1024w, https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes-340x197.png 340w, https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes-768x446.png 768w, https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes.png 1054w" data-medium-file="https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes-340x197.png" data-orig-file="https://litfl.com/wp-content/uploads/2018/08/QT-nomogram-risk-stratification-for-torsades-de-pointes.png" data-orig-size="1054,612" data-permalink="https://litfl.com/qt-interval-ecg-library/qt-nomogram-risk-stratification-for-torsades-de-pointes/" decoding="async" loading="lazy" src="../images/d5e48227_QT-nomogram-risk-stratification-for-torsades-de-pointes-1024x595.png" style="max-width:100%;height:auto;"/></figure>
+<div class="wp-block-genesis-blocks-gb-accordion gb-font-size-18 gb-block-accordion"><details><summary class="gb-accordion-title">Chan et al plots of QT-HR pairs</summary></details></div>
+<h5 class="wp-block-heading" id="h-references">References</h5>
+<ul class="wp-block-list">
+<li>Sagie A, Larson MG, Goldberg RJ, Bengtson JR, Levy D. <a href="https://pubmed.ncbi.nlm.nih.gov/1519533/" rel="noopener" target="_blank">An improved method for adjusting the QT interval for heart rate (the Framingham Heart Study)</a>. Am J Cardiol. 1992 Sep 15;70(7):797-801</li>
+<li>Gaita F, Giustetto C, Bianchi F et al. <a href="https://www.ahajournals.org/doi/abs/10.1161/01.CIR.0000085071.28695.C4" rel="noopener" target="_blank">Short QT Syndrome: a familial cause of sudden death</a>. Circulation. 2003: 108: 965-70.</li>
+<li>Chan A, Isbister GK, Kirkpatrick CMJ, Dufful SB. <a href="https://academic.oup.com/qjmed/article/100/10/609/1523194" rel="noopener" target="_blank">Drug-induced QT prolongation and torsades de pointes: evaluation of a QT nomogram.</a> QJM: An International Journal of Medicine. 2007. 100(10)609-615</li>
+<li>Taggart NW, Haglund CM, Tester DJ, Ackerman MJ. <a href="https://pubmed.ncbi.nlm.nih.gov/17502575/" rel="noopener" target="_blank">Diagnostic miscues in congenital long-QT syndrome</a>. Circulation. 2007 May 22;115(20):2613-20</li>
+<li>Vetter VL. <a href="https://pubmed.ncbi.nlm.nih.gov/17515476/" rel="noopener" target="_blank">Clues or miscues? How to make the right interpretation and correctly diagnose long-QT syndrome</a>. Circulation 2007;115:2595–8.</li>
+<li>Viskin S. <a href="https://pubmed.ncbi.nlm.nih.gov/19389656/" rel="noopener" target="_blank">The QT interval: too long, too short or just right</a>. Heart Rhythm. 2009 May;6(5):711-5. Epub 2009 Mar 3</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dotted gb-spacer-divider gb-divider-size-2"></p><hr/>
+<p><strong>ECG Library Basics</strong></p>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-advanced-reading">Advanced Reading</h5>
+<p>Online</p>
+<p>Textbooks</p>
+<ul class="wp-block-list" id="block-f25c810a-cf52-46e9-893c-6d63677e3592">
+<li>Zimmerman FH. <a href="https://www.amazon.com/ECG-Core-Curriculum-Franklin-Zimmerman/dp/0071785213?&amp;_encoding=UTF8&amp;tag=lifinthefas-20&amp;linkCode=ur2&amp;linkId=cbbbac4ca2d06e45c89a0c54ae2625ba&amp;camp=1789&amp;creative=9325" rel="noopener" target="_blank">ECG Core Curriculum</a>. 2023</li>
+<li>Mattu A, Berberian J, Brady WJ. <a href="https://www.amazon.com/Emergency-ECGs-Case-Based-Review-Interpretations/dp/1929854668/?&amp;_encoding=UTF8&amp;tag=lifinthefas-20&amp;linkCode=ur2&amp;linkId=4b7f6d19c46cc3419124133fcca9435c&amp;camp=1789&amp;creative=9325" rel="noopener" target="_blank">Emergency ECGs: Case-Based Review and Interpretations</a>, 2022</li>
+<li>Straus DG, Schocken DD. <a href="https://www.amazon.com/gp/product/1496397452/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1496397452&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=2d0818fa36353cc6412603ee196d1b85" rel="noopener" target="_blank">Marriott’s Practical Electrocardiography</a> 13e, 2021</li>
+<li>Brady WJ, Lipinski MJ et al. <a href="https://www.amazon.com/gp/product/1118754557/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1118754557&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=b8eca6505a3a817a13bdfdad54ec388d" rel="noopener" target="_blank">Electrocardiogram in Clinical Medicine</a>. 1e, 2020</li>
+<li>Mattu A, Tabas JA, Brady WJ. <a href="https://www.amazon.com/gp/product/1732748608/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1732748608&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=66a02ee50cb9ecda3ed11bb076e6840b" rel="noopener" target="_blank">Electrocardiography in Emergency, Acute, and Critical Care</a>. 2e, 2019</li>
+<li>Hampton J, Adlam D. <a href="https://www.amazon.co.uk/ECG-Made-Practical-7e/dp/0702074608/?&amp;_encoding=UTF8&amp;tag=l0534-21&amp;linkCode=ur2&amp;linkId=b0bc3655341b3da8bf92bd7ec74a9218&amp;camp=1634&amp;creative=6738" rel="noopener" target="_blank">The ECG Made Practical</a> 7e, 2019</li>
+<li>Kühn P, Lang C, Wiesbauer F. <a href="https://amzn.to/3XBND1k" rel="noopener" target="_blank">ECG Mastery: The Simplest Way to Learn the ECG</a>. 2015</li>
+<li>Grauer K. <a href="https://www.amazon.com/gp/product/B00HX29ZAO/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=B00HX29ZAO&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=c79de39bfbd09128309011aeab2e9774" rel="noopener" target="_blank">ECG Pocket Brain (Expanded)</a> 6e, 2014</li>
+<li>Surawicz B, Knilans T. <a href="https://www.amazon.com/gp/product/1416037748/ref=as_li_tl?ie=UTF8&amp;camp=1789&amp;creative=9325&amp;creativeASIN=1416037748&amp;linkCode=as2&amp;tag=lifinthefas-20&amp;linkId=6393f6e2ba0b73b983fe950b6cf96f32" rel="noopener" target="_blank">Chou’s Electrocardiography in Clinical Practice: Adult and Pediatric</a> 6e, 2008</li>
+<li>Chan TC. <a href="https://amzn.to/2QI04Eb" rel="noopener" target="_blank">ECG in Emergency Medicine and Acute Care</a> 1e, 2004</li>
+</ul>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<h5 class="wp-block-heading" id="h-litfl-further-reading">LITFL Further Reading</h5>
+<p class="wp-block-genesis-blocks-gb-spacer gb-block-spacer gb-divider-dashed gb-spacer-divider gb-divider-size-1"></p><hr/>
+<p class="molongui-clearfix"></p><div class="m-a-box" data-author-archived="" data-author-id="29" data-author-type="user" data-box-layout="slim" data-box-position="below" data-multiauthor="true"><div class="m-a-box-container"><div class="m-a-box-tab m-a-box-content m-a-box-profile" data-author-ref="user-29" data-profile-layout="layout-1" itemid="https://litfl.com/author/edward-burns/" itemscope="" itemtype="https://schema.org/Person"><p class="m-a-box-content-top"></p><div class="m-a-box-content-middle"><div class="m-a-box-item m-a-box-data"><div class="m-a-box-bio" itemprop="description"><p>Emergency Physician in Prehospital and Retrieval Medicine in Sydney, Australia. He has a passion for ECG interpretation and medical education | <a href="https://litfl.com/ecg-library/" rel="noopener" target="_blank">ECG Library</a> |</p></div></div></div><p class="m-a-box-content-bottom"></p></div></div></div>
+<p class="molongui-clearfix"></p><div class="m-a-box" data-author-archived="" data-author-id="52" data-author-type="user" data-box-layout="slim" data-box-position="below" data-multiauthor="true"><div class="m-a-box-container"><div class="m-a-box-tab m-a-box-content m-a-box-profile" data-author-ref="user-52" data-profile-layout="layout-1" itemid="https://litfl.com/author/robertwbuttner/" itemscope="" itemtype="https://schema.org/Person"><p class="m-a-box-content-top"></p><div class="m-a-box-content-middle"><div class="m-a-box-item m-a-box-data"><div class="m-a-box-bio" itemprop="description"><p>MBBS DDU (Emergency) CCPU. Adult/Paediatric Emergency Medicine Advanced Trainee in Melbourne, Australia. Special interests in diagnostic and procedural ultrasound, medical education, and ECG interpretation. Co-creator of the LITFL <a href="https://litfl.com/ecg-library/" rel="noopener" target="_blank">ECG Library</a>. Twitter: <a href="https://x.com/rob_buttner" rel="noopener" target="_blank">@rob_buttner</a></p></div></div></div><p class="m-a-box-content-bottom"></p></div></div></div><p class="litfl-d9898a811a1d840fc99a6c0761aa9e32 litfl-medmastery-after-content" id="litfl-d9898a811a1d840fc99a6c0761aa9e32"></p> </div>
+</article>
+</div></body>
+</div>
+
+<hr>
+<p style="font-size:.75rem;color:#aaa;text-align:center;">
+  Content © <a href="https://litfl.com" target="_blank">litfl.com</a> —
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>
+</p>
+
+<a id="back-to-top" href="#" title="Back to top" aria-label="Back to top">↑</a>
+<script>
+(function() {
+  var btn = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function() {
+    btn.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
